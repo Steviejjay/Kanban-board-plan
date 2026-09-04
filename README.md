@@ -2,7 +2,7 @@
 
 A drag-free, click-based Kanban board built with React and Tailwind CSS, focused on clean state management and predictable data flow over visual polish.
 
-**Live demo:** _add your Vercel link here once deployed_
+**Live demo:** https://kanban-board-plan.vercel.app/
 
 ## Overview
 
